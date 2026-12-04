@@ -1,0 +1,42 @@
+[
+  {
+    "name": "context-braid",
+    "repository": "https://github.com/nicholas-ruest/context-braid",
+    "revision": "eb6c12293bc87c865979c6d61d0b7b289a1275ab",
+    "license": "MIT",
+    "description": "Conflict-preserving append-only context ledgers for multi-agent teams",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "source-skim",
+    "repository": "https://github.com/nicholas-ruest/source-skim",
+    "revision": "a864027849191fb9760aabe4ab4b2d2fdc6ab17c",
+    "license": "MIT",
+    "description": "Deterministic, provenance-preserving context manifests under a token budget",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "predicate-receipt",
+    "repository": "https://github.com/nicholas-ruest/predicate-receipt",
+    "revision": "05e84c2069c330359722c5d8006fbef4290a3f0e",
+    "license": "MIT",
+    "description": "Deterministic JSON policy checks with tamper-evident admission receipts",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "influence-cut",
+    "repository": "https://github.com/nicholas-ruest/influence-cut",
+    "revision": "94823561da9c49ad4fca38c50e5eaa62c5d04dc8",
+    "license": "MIT OR Apache-2.0",
+    "description": "Plan bounded repair of provenance-linked agent state after an input is revoked",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "spanstamp",
+    "repository": "https://github.com/nicholas-ruest/spanstamp",
+    "revision": "8f27380f7a3f34bacef00525dc25af5b15cc5769",
+    "license": "MIT",
+    "description": "Durable, content-addressed review anchors for Markdown",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  }
+]
