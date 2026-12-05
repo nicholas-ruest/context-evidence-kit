@@ -7,17 +7,22 @@ description = "Context Evidence Kit: 5 tools in one Rust executable"
 license = "MIT"
 repository = "https://github.com/nicholas-ruest/context-evidence-kit"
 
+readme = "README.md"
+keywords = ["cli", "toolkit", "rust"]
+categories = ["command-line-utilities"]
+exclude = ["npm/**", "dist/**", "target/**", ".github/**"]
+
 [workspace]
 resolver = "3"
 members = ["crates/*"]
 
 [dependencies]
 clap = "4.5"
-context-braid = { path = "crates/context-braid" }
-source-skim = { path = "crates/source-skim" }
-predicate-receipt = { path = "crates/predicate-receipt" }
-influence-cut = { path = "crates/influence-cut" }
-spanstamp = { path = "crates/spanstamp" }
+context-braid = { path = "crates/context-braid", version = "=0.1.0" }
+source-skim = { path = "crates/source-skim", version = "=0.1.0" }
+predicate-receipt = { path = "crates/predicate-receipt", version = "=0.1.0" }
+influence-cut = { path = "crates/influence-cut", version = "=0.1.0" }
+spanstamp = { path = "crates/spanstamp", version = "=0.1.0" }
 
 [dev-dependencies]
 assert_cmd = "2"

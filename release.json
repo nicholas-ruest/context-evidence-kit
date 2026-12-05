@@ -1,0 +1,25 @@
+{
+  "kit": "context-evidence-kit",
+  "components": [
+    {
+      "name": "context-braid",
+      "version": "0.1.0"
+    },
+    {
+      "name": "source-skim",
+      "version": "0.1.0"
+    },
+    {
+      "name": "predicate-receipt",
+      "version": "0.1.0"
+    },
+    {
+      "name": "influence-cut",
+      "version": "0.1.0"
+    },
+    {
+      "name": "spanstamp",
+      "version": "0.1.0"
+    }
+  ]
+}
